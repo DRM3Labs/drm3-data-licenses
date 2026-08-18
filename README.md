@@ -79,6 +79,16 @@ see the carve-out in the source doc before adding them.
 
 **Total: 27 sources across 8 categories.**
 
+## Other input classes
+
+The tables above cover the open-data sources ingested by Signals. Two other classes of input carry
+their own basis, documented here so a downstream data agreement can point at one place:
+
+- **[News sourcing posture](news-sourcing.md)** - the syndicated news feeds the DRM3 news pipeline
+  reads, the machine-readable consent it checks before reading, and the opt-out.
+- **[First-party instrument data](first-party.md)** - domain and DNS intelligence, public-network
+  scans, and federal spending, measured directly by DRM3's own instruments.
+
 ## License Types
 
 - **US Gov Public Domain** - Federal government data, no restrictions
