@@ -46,7 +46,7 @@ before adding it.
 
 ## How We Use It
 Federal spending signal in DRM3 products. Ingested through the Open Signals collector,
-refined in the lakehouse into an agency fiscal-state series with period-over-period deltas,
+refined by DRM3 into an agency fiscal-state series with period-over-period deltas,
 and served out through the metered, signed Data Extract API.
 
 ## Commercial Use
