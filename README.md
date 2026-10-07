@@ -105,14 +105,16 @@ All data is:
 1. **Fetched** via public APIs on a scheduled cadence
 2. **Signed** with Ed25519 per-row provenance receipts (row-level attestation)
 3. **Rolled up** into Merkle trees per batch
-4. **Stored** in D1 (7-day hot cache) and BigQuery (permanent archive)
+4. **Stored** in a 7-day hot cache and a permanent archive
 5. **Served** via authenticated API with provenance verification
 
 We do NOT resell raw data. All data is transformed via provenance signing and aggregation.
 
 ## Links
 
-- [Signals Dashboard](https://signals.data.drm3.network)
-- [API Playground](https://signals.data.drm3.network/api)
-- [Signing Keys](https://signals.data.drm3.network/.well-known/signals-3p-keys.json)
-- [Health](https://signals.data.drm3.network/health)
+Two of these pages are open to anyone. The dashboard and the API playground sit behind the Signals sign-in; the sign-in page issues a key.
+
+- [Signing Keys](https://signals.data.drm3.network/.well-known/signals-3p-keys.json) (open)
+- [Health](https://signals.data.drm3.network/health) (open)
+- [Signals Dashboard](https://signals.data.drm3.network) (sign in)
+- [API Playground](https://signals.data.drm3.network/api) (sign in)
