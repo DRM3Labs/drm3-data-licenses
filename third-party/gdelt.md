@@ -13,7 +13,7 @@ https://www.gdeltproject.org/about.html (terms described on about page)
 Free, open data. No formal license document but explicitly described as open and freely available for any use.
 
 ## Data We Collect
-Global event data, media mentions, tone/sentiment, themes, and geographic references via the GDELT Analysis Service (GKG, Events, Mentions databases). Accessed via the GDELT DOC API and BigQuery public datasets.
+Global event data, media mentions, tone/sentiment, themes, and geographic references via the GDELT Analysis Service (GKG, Events, Mentions databases). Accessed through the raw 15-minute GKG 2.1 files at `data.gdeltproject.org/gdeltv2` since 2026-12-01 (the GDELT DOC API before that), and the BigQuery public datasets.
 
 ## How We Use It
 Global events and media signal in DRM3 products. GDELT data provides real-time global event monitoring, media sentiment, and geographic event context for data enrichment and trend analysis.

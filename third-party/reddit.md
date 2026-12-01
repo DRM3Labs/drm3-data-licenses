@@ -13,7 +13,7 @@ https://www.reddit.com/wiki/api-terms
 API ToS (proprietary, revised 2023 with commercial pricing)
 
 ## Data We Collect
-Public post and comment data from specified subreddits via the Reddit API (OAuth2). Includes post titles, scores, comment counts, timestamps, and subreddit metadata. Used for sentiment analysis and social signal aggregation.
+None since 2026-12-01. The collector read the public RSS feeds of specified subreddits (post titles, scores, comment counts, timestamps, subreddit metadata), never the OAuth2 API. Reddit stopped serving those feeds to readers without a login on 2026-11-17, and access under its terms needs an approved OAuth2 app and a commercial agreement, neither held, so the source is switched off. Rows collected before 2026-11-17 remain in the archive.
 
 ## How We Use It
 Social sentiment signal in DRM3 products. Reddit data provides public discourse context for topics relevant to our domain intelligence. Aggregated sentiment scores and trending topic detection, not individual post display.
