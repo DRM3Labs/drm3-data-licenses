@@ -17,8 +17,11 @@
 - MLB Stats API: proprietary. "The accounts, descriptions, data and presentation in the referring page (the "Materials") are proprietary content of MLB Advanced Media, L.P".
 
 ## Data We Collect
+None since 2026-12-07 19:58 UTC. Before that the collector read:
 - API-Sports: final scores of the day's games in a fixed list of leagues: the teams, the score, the league and the date. Each final game is recorded once.
 - MLB Stats API: the regular-season standings of each MLB team: wins, losses and place in its division.
+
+It stopped because neither source's terms grant a license to publish the data in DRM3's products.
 
 ## How We Use It
 Sports signal in DRM3 products. Each final game and each standing is a dated record of a result.

@@ -33,7 +33,7 @@ Seven publishers, each with its own terms:
 - SCOTUSblog: proprietary. Its terms grant use "solely for your own personal, noncommercial use".
 
 ## Data We Collect
-Feed items only: each item's title, link, publication date and summary as the feed publishes it, read hourly. Never the full article behind the link.
+Feed items only: each item's title, link, publication date and summary as the feed publishes it, read hourly. Never the full article behind the link. The SCOTUSblog feed is not read since 2026-12-07 19:58 UTC: its terms limit use to personal, noncommercial use.
 
 ## How We Use It
 Government and policy signal in DRM3 products. Each item is a dated record that a publisher released a report, a statement, an advisory or a speech, with a link back to the publisher.

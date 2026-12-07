@@ -18,7 +18,7 @@ Every data source ingested by Signals is documented here with its license type, 
 | [SEC EDGAR](third-party/sec-edgar.md) | US Gov Public Domain | No | No | [sec.gov/edgar](https://www.sec.gov/edgar/searchedgar/accessing-edgar-data.htm) |
 | [US Census](third-party/census.md) | US Gov Public Domain | No | No | [census.gov/data](https://www.census.gov/data/developers.html) |
 | [USAspending.gov](third-party/usaspending.md) | CC0 1.0 Universal | No | No* | [api.usaspending.gov](https://api.usaspending.gov/api/v2/) |
-| [Government RSS Feeds](third-party/gov_rss.md) | US Gov Public Domain; SCOTUSblog proprietary | No | Requested | One link a publisher, in the source doc |
+| [Government RSS Feeds](third-party/gov_rss.md) | US Gov Public Domain; SCOTUSblog proprietary (not read since 2026-12-07) | No | Requested | One link a publisher, in the source doc |
 | [U.S. Treasury Fiscal Data](third-party/treasury_fiscal.md) | US Gov Public Domain | No | No | [fiscaldata.treasury.gov](https://fiscaldata.treasury.gov/about-us/) |
 
 \* No attribution for the CC0 body of the data. Award/recipient-level records carry
@@ -65,7 +65,7 @@ see the carve-out in the source doc before adding them.
 
 | Source | License | Key | Attribution | Terms |
 |--------|---------|-----|-------------|-------|
-| [Sports Results](third-party/sports_results.md) | API ToS (API-Sports); MLBAM non-commercial | Yes | No | [api-sports.io/terms](https://api-sports.io/terms) |
+| [Sports Results](third-party/sports_results.md) | API ToS (API-Sports); MLBAM non-commercial (not read since 2026-12-07) | Yes | No | [api-sports.io/terms](https://api-sports.io/terms) |
 
 ### Social (3 sources)
 
@@ -103,7 +103,7 @@ see the carve-out in the source doc before adding them.
 |--------|---------|-----|-------------|-------|
 | [CoinGecko](third-party/coingecko.md) | API ToS | Yes | Yes | [coingecko.com/terms](https://www.coingecko.com/en/terms) |
 | [Google Custom Search](third-party/google-search.md) | API ToS | Yes | Yes | [developers.google.com](https://developers.google.com/custom-search/v1/terms) |
-| [Colombia Public Holidays](third-party/co_holidays.md) | Nager.Date ToS (commercial use needs sponsorship) | No | No | [nagerholidays.com](https://nagerholidays.com/legal/termsofservice) |
+| [Colombia Public Holidays](third-party/co_holidays.md) | Nager.Date ToS (commercial use needs sponsorship; not read since 2026-12-07) | No | No | [nagerholidays.com](https://nagerholidays.com/legal/termsofservice) |
 
 **Total: 40 sources across 11 categories.**
 

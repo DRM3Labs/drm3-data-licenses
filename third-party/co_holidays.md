@@ -13,7 +13,7 @@ https://nagerholidays.com/legal/termsofservice
 Nager.Date terms of service. The Nager.Date source code is MIT licensed; the terms state no license for the holiday data.
 
 ## Data We Collect
-Colombia's national public holidays from three days ago to 120 days ahead: the date, the Spanish and English names, the weekday, whether the date is fixed, and whether it makes a long weekend.
+None since 2026-12-07 19:58 UTC. The collector read Colombia's national public holidays from three days ago to 120 days ahead (the date, the Spanish and English names, the weekday, whether the date is fixed, and whether it makes a long weekend). It stopped because the terms require active sponsorship for commercial use, which DRM3 does not hold.
 
 ## How We Use It
 Calendar signal in DRM3 products for Colombia: the holidays and three-day weekends that shape travel, retail and the news week.
