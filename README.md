@@ -6,7 +6,7 @@ Every data source ingested by Signals is documented here with its license type, 
 
 ## Sources by Category
 
-### Government (8 sources)
+### Government (10 sources)
 
 | Source | License | Key | Attribution | Terms |
 |--------|---------|-----|-------------|-------|
@@ -18,12 +18,14 @@ Every data source ingested by Signals is documented here with its license type, 
 | [SEC EDGAR](third-party/sec-edgar.md) | US Gov Public Domain | No | No | [sec.gov/edgar](https://www.sec.gov/edgar/searchedgar/accessing-edgar-data.htm) |
 | [US Census](third-party/census.md) | US Gov Public Domain | No | No | [census.gov/data](https://www.census.gov/data/developers.html) |
 | [USAspending.gov](third-party/usaspending.md) | CC0 1.0 Universal | No | No* | [api.usaspending.gov](https://api.usaspending.gov/api/v2/) |
+| [Government RSS Feeds](third-party/gov_rss.md) | US Gov Public Domain; SCOTUSblog proprietary | No | Requested | One link a publisher, in the source doc |
+| [U.S. Treasury Fiscal Data](third-party/treasury_fiscal.md) | US Gov Public Domain | No | No | [fiscaldata.treasury.gov](https://fiscaldata.treasury.gov/about-us/) |
 
 \* No attribution for the CC0 body of the data. Award/recipient-level records carry
 embedded Dun & Bradstreet fields under their own attribution notice - not ingested today,
 see the carve-out in the source doc before adding them.
 
-### Financial (4 sources)
+### Financial (6 sources)
 
 | Source | License | Key | Attribution | Terms |
 |--------|---------|-----|-------------|-------|
@@ -31,6 +33,8 @@ see the carve-out in the source doc before adding them.
 | [Etherscan](third-party/etherscan.md) | API ToS | Yes | Yes | [etherscan.io/terms](https://etherscan.io/terms) |
 | [FDIC](third-party/fdic.md) | US Gov Public Domain | No | No | [fdic.gov](https://www.fdic.gov/policies/information/) |
 | [NASDAQ](third-party/nasdaq.md) | FTP Public | No | No | [nasdaqtrader.com](https://www.nasdaqtrader.com/Trader.aspx?id=FTPdirectory) |
+| [mempool.space](third-party/mempool.md) | API ToS | No | No | [mempool.space/terms-of-service](https://mempool.space/terms-of-service) |
+| [Colombia TRM](third-party/co_trm.md) | CC BY-SA 4.0 | No | Yes | [datos.gov.co](https://herramientas.datos.gov.co/terminos) |
 
 ### Environmental (3 sources)
 
@@ -39,6 +43,29 @@ see the carve-out in the source doc before adding them.
 | [Open-Meteo](third-party/open-meteo.md) | CC BY 4.0 | No | Yes | [open-meteo.com/terms](https://open-meteo.com/en/terms) |
 | [USGS Earthquakes](third-party/usgs-earthquakes.md) | US Gov Public Domain | No | No | [earthquake.usgs.gov](https://earthquake.usgs.gov/fdsnws/event/1/) |
 | [USGS Water](third-party/usgs-water.md) | US Gov Public Domain | No | No | [waterservices.usgs.gov](https://waterservices.usgs.gov/) |
+
+### Space (5 sources)
+
+| Source | License | Key | Attribution | Terms |
+|--------|---------|-----|-------------|-------|
+| [CelesTrak Reentries](third-party/celestrak_reentry.md) | Usage policy | No | No | [celestrak.org](https://celestrak.org/usage-policy.php) |
+| [CNEOS Close Approaches](third-party/cneos_close_approach.md) | JPL Fair Use Policy | No | Yes | [ssd-api.jpl.nasa.gov](https://ssd-api.jpl.nasa.gov/) |
+| [CNEOS Fireballs](third-party/cneos_fireball.md) | JPL Fair Use Policy | No | Yes | [ssd-api.jpl.nasa.gov](https://ssd-api.jpl.nasa.gov/) |
+| [CNEOS Sentry](third-party/cneos_sentry.md) | JPL Fair Use Policy | No | Yes | [ssd-api.jpl.nasa.gov](https://ssd-api.jpl.nasa.gov/) |
+| [NOAA SWPC Kp Index](third-party/noaa_swpc_kp.md) | US Gov Public Domain | No | No | [weather.gov/disclaimer](https://www.weather.gov/disclaimer) |
+
+### Health (2 sources)
+
+| Source | License | Key | Attribution | Terms |
+|--------|---------|-----|-------------|-------|
+| [Food and Drug Recalls](third-party/food_recall.md) | CC0 1.0 (openFDA); US Gov (FSIS) | No | Requested | [open.fda.gov/terms](https://open.fda.gov/terms/) |
+| [Nutrition Studies](third-party/nutrition_study.md) | Public domain (NCBI); EMBL-EBI terms; ClinicalTrials.gov terms | No | Yes | [ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/home/about/policies/) |
+
+### Sports (1 source)
+
+| Source | License | Key | Attribution | Terms |
+|--------|---------|-----|-------------|-------|
+| [Sports Results](third-party/sports_results.md) | API ToS (API-Sports); MLBAM non-commercial | Yes | No | [api-sports.io/terms](https://api-sports.io/terms) |
 
 ### Social (3 sources)
 
@@ -70,14 +97,15 @@ see the carve-out in the source doc before adding them.
 | [Mozilla Observatory](third-party/mozilla-observatory.md) | MPL 2.0 | No | No | [observatory.mozilla.org](https://observatory.mozilla.org/) |
 | [Tranco](third-party/tranco.md) | Free / Academic | No | Yes | [tranco-list.eu](https://tranco-list.eu/) |
 
-### Other (2 sources)
+### Other (3 sources)
 
 | Source | License | Key | Attribution | Terms |
 |--------|---------|-----|-------------|-------|
 | [CoinGecko](third-party/coingecko.md) | API ToS | Yes | Yes | [coingecko.com/terms](https://www.coingecko.com/en/terms) |
 | [Google Custom Search](third-party/google-search.md) | API ToS | Yes | Yes | [developers.google.com](https://developers.google.com/custom-search/v1/terms) |
+| [Colombia Public Holidays](third-party/co_holidays.md) | Nager.Date ToS (commercial use needs sponsorship) | No | No | [nagerholidays.com](https://nagerholidays.com/legal/termsofservice) |
 
-**Total: 27 sources across 8 categories.**
+**Total: 40 sources across 11 categories.**
 
 ## Other input classes
 
@@ -93,6 +121,9 @@ their own basis, documented here so a downstream data agreement can point at one
 
 - **US Gov Public Domain** - Federal government data, no restrictions
 - **CC BY 4.0** - Free to use with attribution (Open-Meteo)
+- **CC BY-SA 4.0** - Free to use with attribution; shared adaptations carry the same license (Colombia TRM)
+- **CC0 1.0** - Public domain dedication (USAspending.gov, openFDA)
+- **JPL Fair Use Policy / Usage policy** - Rules for automated access with no stated data license (NASA JPL, CelesTrak)
 - **API ToS** - Proprietary terms, typically allows display but not raw resale
 - **Free / Academic** - Open for non-commercial use, attribution expected
 - **MPL 2.0** - Mozilla Public License, open source
