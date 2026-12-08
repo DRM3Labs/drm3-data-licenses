@@ -61,10 +61,11 @@ see the carve-out in the source doc before adding them.
 | [Food and Drug Recalls](third-party/food_recall.md) | CC0 1.0 (openFDA); US Gov (FSIS) | No | Requested | [open.fda.gov/terms](https://open.fda.gov/terms/) |
 | [Nutrition Studies](third-party/nutrition_study.md) | Public domain (NCBI); EMBL-EBI terms; ClinicalTrials.gov terms | No | Yes | [ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/home/about/policies/) |
 
-### Sports (1 source)
+### Sports (2 sources)
 
 | Source | License | Key | Attribution | Terms |
 |--------|---------|-----|-------------|-------|
+| [Final Scores from the News](third-party/news_finals.md) | Read from the news feeds publishers syndicate; two outlets must agree (since 2026-12-08) | No | Article addresses kept | [news-sourcing.md](news-sourcing.md) |
 | [Sports Results](third-party/sports_results.md) | API ToS (API-Sports); MLBAM non-commercial (not read since 2026-12-07) | Yes | No | [api-sports.io/terms](https://api-sports.io/terms) |
 
 ### Social (3 sources)
@@ -105,7 +106,7 @@ see the carve-out in the source doc before adding them.
 | [Google Custom Search](third-party/google-search.md) | API ToS | Yes | Yes | [developers.google.com](https://developers.google.com/custom-search/v1/terms) |
 | [Colombia Public Holidays](third-party/co_holidays.md) | Colombian law, free to reproduce (computed from Ley 51 de 1983 and Ley 2578 de 2026 since 2026-12-07; Nager.Date not read) | No | No | [Ley 23 de 1982, art. 41](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=3431) |
 
-**Total: 40 sources across 11 categories.**
+**Total: 41 sources across 11 categories.**
 
 ## Other input classes
 

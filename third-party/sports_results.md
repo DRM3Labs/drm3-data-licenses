@@ -23,6 +23,9 @@ None since 2026-12-07 19:58 UTC. Before that the collector read:
 
 It stopped because neither source's terms grant a license to publish the data in DRM3's products.
 
+Since 2026-12-08 final scores come from the news DRM3 already holds, when two separate outlets agree:
+[Final Scores from the News](news_finals.md). Standings have no replacement.
+
 ## How We Use It
 Sports signal in DRM3 products. Each final game and each standing is a dated record of a result.
 
@@ -46,4 +49,4 @@ Not stated by either provider. Each record names its source.
 - MLB Stats API: individual, non-commercial, non-bulk use only, unless MLBAM authorizes otherwise in writing
 
 ## Last Reviewed
-2026-12-07
+2026-12-08
